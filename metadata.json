@@ -1,0 +1,8 @@
+{
+  "name": "Supplier Virtual Office",
+  "description": "A dashboard for suppliers to manage their virtual office, orders, and trade services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
